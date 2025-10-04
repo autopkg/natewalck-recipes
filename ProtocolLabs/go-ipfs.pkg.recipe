@@ -106,8 +106,6 @@
 					<string>%RECIPE_CACHE_DIR%</string>
 					<key>id</key>
 					<string>ai.protocol.ipfs</string>
-					<key>options</key>
-					<string>purge_ds_store</string>
 					<key>scripts</key>
 					<string>Scripts</string>
 					<key>chown</key>
