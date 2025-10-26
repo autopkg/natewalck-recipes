@@ -98,8 +98,6 @@
 			<string>PkgCreator</string>
 			<key>Arguments</key>
 			<dict>
-				<key>pkgname</key>
-				<string>%NAME%-%version%</string>
 				<key>pkg_request</key>
 				<dict>
 					<key>pkgdir</key>
@@ -108,6 +106,8 @@
 					<string>ai.protocol.ipfs</string>
 					<key>options</key>
 					<string>purge_ds_store</string>
+					<key>pkgname</key>
+					<string>%NAME%-%version%</string>
 					<key>scripts</key>
 					<string>Scripts</string>
 					<key>chown</key>
